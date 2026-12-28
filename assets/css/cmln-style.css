@@ -2019,7 +2019,7 @@ html, body {
       line-height: 20px;
       margin-bottom: 30px; } }
 .tyc {
-  background-color: #004FEF;
+  background-color: #00287A;
   padding-bottom: 90px; }
   .tyc .accordion .accordion-item {
     border: 0px;
@@ -2274,7 +2274,7 @@ html, body {
   .seccion_como_logramos .subtitulo {
     letter-spacing: -0.5px; } }
 .seccion_curso {
-  background-color: #7618BE;
+  background-color: #390056;
   padding: 70px 0; }
   .seccion_curso img {
     width: 100%;
@@ -2287,12 +2287,20 @@ html, body {
   .seccion_curso h3 {
     font-family: 'IBMPlexSans-Regular';
     color: #ffffff;
-    font-size: 40px;
-    line-height: 40px;
+    font-size: 32px;
+    line-height: 1.35;
     margin-bottom: 50px;
     text-align: center; }
     .seccion_curso h3 span {
+      display: inline-block;
+      padding: 0 .5em;
+      border-radius: .25em;
+      background-color: #ffffff;
+      color: #390056;
       font-family: 'IBMPlexSans-BoldItalic'; }
+    .seccion_curso h3 strong {
+      font-family: 'IBMPlexSans-Bold';
+      font-weight: normal; }
   .seccion_curso .subtitulo {
     font-family: 'IBMPlexSans-Bold';
     color: #ffffff;
@@ -2338,21 +2346,29 @@ html, body {
     margin-top: 0; } }
 @media (max-width: 768px) {
   .seccion_curso {
-    background-image: url("https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/berlitz-pe-landing-grupales-beneficio-mobile-1.png");
+    background-image: url("https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/Group%20845-1.png");
+    background-size: 100% auto;
     background-repeat: no-repeat;
     background-position: center top;
-    padding-top: 200px;
+    /* Alto de la foto (1146 x 800) a todo el ancho */
+    padding-top: 69.8vw;
     padding-bottom: 0;
     overflow: hidden; }
     .seccion_curso .side {
-      padding-top: 90px; }
+      padding-top: 30px; }
     .seccion_curso h3 {
-      font-size: 40px;
-      line-height: 40px;
-      margin-bottom: 30px; }
+      font-size: min(32px, 8.4vw);
+      line-height: 1.35;
+      margin-bottom: 20px; }
+      .seccion_curso h3 span {
+        margin-top: 6px;
+        font-size: 1.4em;
+        line-height: 1.25; }
     .seccion_curso .subtitulo {
-      font-family: 'IBMPlexSans-Regular';
-      font-size: 24px; }
+      max-width: 13em;
+      margin: 0 auto 40px;
+      font-size: 24px;
+      line-height: 1.15; }
     .seccion_curso .lista_items article img {
       max-width: 130px; }
     .seccion_curso .lista_items article .texto {
@@ -2366,12 +2382,14 @@ html, body {
     .seccion_curso .cursos_profesor_en_vivo {
       margin-bottom: 30px; } }
 .marquesina {
+  background-color: #520079;
   color: #fff;
   overflow: hidden;
   white-space: nowrap;
-  padding: 10px 0;
+  margin-top: 40px;
+  padding: 40px 0;
   position: relative;
-  padding-top: 50px; }
+}
   .marquesina::before, .marquesina::after {
     content: "";
     position: absolute;
@@ -2382,10 +2400,10 @@ html, body {
     z-index: 2; }
   .marquesina::before {
     left: 0;
-    background: linear-gradient(to right, #7618BE, transparent); }
+    background: linear-gradient(to right, #520079, transparent); }
   .marquesina::after {
     right: 0;
-    background: linear-gradient(to left, #7618BE, transparent); }
+    background: linear-gradient(to left, #520079, transparent); }
   .marquesina__track {
     display: flex;
     width: max-content;
@@ -2395,9 +2413,10 @@ html, body {
     gap: 34px;
     padding-right: 34px; }
     .marquesina__content span {
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
+      font-family: 'IBMPlexSans-Bold';
+      font-size: 15px;
+      font-weight: normal;
+      letter-spacing: 0;
       text-transform: uppercase; }
   .marquesina:hover__track {
     animation-play-state: paused; }
@@ -2414,17 +2433,20 @@ html, body {
     animation: none; } }
 @media (max-width: 768px) {
   .marquesina {
-    background-color: #A227E0;
+    background-color: #520079;
+    margin-top: 0;
     padding-top: 15px;
     padding-bottom: 40px; }
     .marquesina::before {
       left: 0;
-      background: linear-gradient(to right, #A227E0, transparent); }
+      background: linear-gradient(to right, #520079, transparent); }
     .marquesina::after {
       right: 0;
-      background: linear-gradient(to left, #A227E0, transparent); }
+      background: linear-gradient(to left, #520079, transparent); }
     .marquesina__track {
-      animation: scroll 50s linear infinite; } }
+      animation: scroll 50s linear infinite; }
+    .marquesina__content span {
+      font-size: 14px; } }
 .seccion_workshop {
   border-top: 20px solid #3CDF86;
   position: relative;
@@ -2901,65 +2923,157 @@ html, body {
     .banner_principal .barra_inferior_banner {
       font-size: 20px; } }
 .seccion_beglobal {
-  background-color: #D9F1FF;
+  background-color: #004FEF;
   overflow: hidden; }
   .seccion_beglobal * {
     box-sizing: border-box; }
   .seccion_beglobal img {
+    display: block;
     width: 100%;
     height: auto; }
   .seccion_beglobal .container {
-    position: relative;
-    min-height: 468px;
-    max-width: 860px; }
-  .seccion_beglobal .lazo_left {
-    width: 540px;
-    position: absolute;
-    bottom: 0px;
-    left: 30px; }
-  .seccion_beglobal .lazo_right {
-    width: 457px;
-    position: absolute;
-    top: 0;
-    right: -300px;
-    z-index: 11; }
+    max-width: 1080px;
+    padding-top: 40px; }
   .seccion_beglobal .left_side {
     height: 100%;
-    position: relative;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center; }
+    align-items: center;
+    padding-bottom: 40px;
+    font-size: 23px; }
     .seccion_beglobal .left_side .nube {
-      max-width: 366px;
-      width: 100%;
+      width: 20em;
+      max-width: 100%;
       margin-bottom: -10px; }
     .seccion_beglobal .left_side .slogan {
-      color: #00287A;
-      font-size: 24px;
-      line-height: 26px;
-      font-family: 'IBMPlexSans-Regular';
-      margin-bottom: 30px; }
-      .seccion_beglobal .left_side .slogan span {
-        font-family: 'IBMPlexSans-Bold'; }
-    .seccion_beglobal .left_side .hashtag {
-      width: 298px; }
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: .5em;
+      font-family: 'IBMPlexSans-Bold';
+      line-height: 1.2;
+      white-space: nowrap;
+      color: #ffffff; }
+    .seccion_beglobal .left_side .slogan_fila {
+      display: flex;
+      align-items: center;
+      gap: .5em; }
+    /* El padding inferior extra deja libre la punta de la nube */
+    .seccion_beglobal .left_side .slogan_nube {
+      font-size: 1.2em;
+      padding: .2em .35em .45em;
+      position: relative;
+      top: .125em;
+      background: url("https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/img-nube.png") center / 100% 100% no-repeat; }
+    .seccion_beglobal .left_side .slogan_texto {
+      font-size: .87em; }
+    .seccion_beglobal .left_side .slogan_pill {
+      padding: .15em 1em;
+      border-radius: 50px;
+      background-color: #ffffff;
+      color: #004FEF; }
+    .seccion_beglobal .left_side .slogan_pill_verde {
+      background-color: #3CDF86;
+      color: #00287A; }
   .seccion_beglobal .persona {
-    max-width: 400px;
-    position: relative;
-    z-index: 10; }
+    height: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-end; }
 
-@media (max-width: 768px) {
-  .seccion_beglobal .persona, .seccion_beglobal .lazo_left, .seccion_beglobal .lazo_right {
-    display: none; }
-  .seccion_beglobal .container {
-    height: auto;
-    padding-top: 40px;
-    padding-bottom: 45px;
-    min-height: auto; }
+@media (max-width: 991px) {
   .seccion_beglobal .left_side {
-    height: auto; }
-    .seccion_beglobal .left_side .hashtag {
-      max-width: 184px; } }
+    font-size: 17px; } }
+@media (max-width: 768px) {
+  .seccion_beglobal .persona {
+    display: none; }
+  .seccion_beglobal .left_side {
+    height: auto;
+    font-size: min(4.6vw, 23px); } }
+
+/* Cintillo debajo del banner principal */
+.barra_inferior_banner2.cintillo {
+    background-color: #004FEF;
+}
+.cintillo .cintillo__contenido {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    white-space: nowrap;
+}
+.barra_inferior_banner2.cintillo span {
+    font-family: 'IBMPlexSans-Bold';
+    font-size: 25px;
+    line-height: 1.2;
+    color: #FFFFFF;
+}
+.barra_inferior_banner2.cintillo .cintillo__texto {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+/* El padding inferior extra deja libre la punta de la nube */
+.barra_inferior_banner2.cintillo .cintillo__nube {
+    padding: .15em .25em .4em;
+    background: url(https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/img-nube.png) center / 100% 100% no-repeat;
+    position: relative;
+    top: .125em;
+}
+.barra_inferior_banner2.cintillo .cintillo__pill {
+    padding: .1em .9em;
+    border-radius: 50px;
+    background-color: #FFFFFF;
+    color: #004FEF;
+}
+.barra_inferior_banner2.cintillo .cintillo__pill--verde {
+    background-color: #3CDF86;
+    color: #280064;
+}
+@media (max-width: 768px) {
+    .cintillo .cintillo__contenido { gap: 6px; }
+    .barra_inferior_banner2.cintillo span { font-size: clamp(11px, 3.6vw, 24px); }
+    .barra_inferior_banner2.cintillo .cintillo__texto { gap: 3px; }
+    .barra_inferior_banner2.cintillo .cintillo__pill { padding: .15em .6em; }
+}
+
+/* Boton fijo de llamada / WhatsApp */
+@media (min-width: 601px) {
+    .btn-fixed-call {
+        display: none !important;
+    }
+}
+@media only screen and (max-width: 600px) {
+    .btn-fixed-call a .txt {
+        padding-right: 52px !important;
+        position: relative;
+        color: #FFFFFF !important;
+    }
+    .btn-fixed-call .txt .ico-wsp {
+        display: flex !important;
+    }
+}
+.btn-fixed-call .txt .ico-wsp {
+    background-color: #26A73A;
+    padding: 0;
+    border-radius: 50%;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+}
+.btn-fixed-call .txt .ico-wsp svg {
+    display: block;
+}
+.btn-fixed-call a .img .off .cont-off {
+    background-color: #26A73A !important;
+}
 
 /*# sourceMappingURL=cmln-style.css.map */
