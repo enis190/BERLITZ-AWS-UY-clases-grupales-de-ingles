@@ -394,3 +394,23 @@ function menuEstatico(){
 }
 
 
+
+/**FLECHA DE SUBIR: no aparece sobre el banner y pasa a la derecha cuando termina el formulario */
+(function () {
+    const flecha = document.querySelector(".c-subir");
+    const banner = document.querySelector(".banner_grupal");
+    const columnas = document.querySelector(".layout_form");
+    if (!flecha || !banner || !columnas) return;
+
+    function ubicarFlecha() {
+        // offsetTop no cambia con la animacion de la flecha
+        const topFlecha = flecha.offsetTop;
+        flecha.classList.toggle("c-subir--oculta", banner.getBoundingClientRect().bottom > 0);
+        flecha.classList.toggle("c-subir--derecha", columnas.getBoundingClientRect().bottom <= topFlecha);
+    }
+
+    ubicarFlecha();
+    window.addEventListener("scroll", ubicarFlecha, { passive: true });
+    window.addEventListener("resize", ubicarFlecha);
+    window.addEventListener("load", ubicarFlecha);
+})();

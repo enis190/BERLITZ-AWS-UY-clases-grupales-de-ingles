@@ -3775,4 +3775,16 @@ html, body {
     }
 }
 
+/* Flecha de subir: oculta en el banner y a la derecha cuando termina el formulario */
+.c-subir.c-subir--oculta {
+    scale: 0;
+    pointer-events: none;
+    visibility: hidden;
+}
+@media (min-width: 768px) {
+    .c-subir.c-subir--derecha {
+        right: 25px;
+    }
+}
+
 /*# sourceMappingURL=cmln-style.css.map */
