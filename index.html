@@ -19,7 +19,7 @@
     <link href="assets/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/revolution/navigation.min.css">
     <link rel="stylesheet" href="assets/css/revolution/settings.min.css">
-    <link rel="stylesheet" href="assets/css/cmln-style.css?v=202616">
+    <link rel="stylesheet" href="assets/css/cmln-style.css?v=202620">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.1/css/all.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
@@ -146,16 +146,43 @@
 
 
 
-    <div class="container-fluid">
-        <div class="row">
-            <div class="col-md-12" style="padding:0px">
-                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/banner-desk-Grupal-UY%20(1).png" alt="" class="img-fluid d-none d-md-block"
-                    style="width: 100%;">
-                    <a href="javascript:click_section('seccion_formulario')">
-                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/banner-mob-UY-Grupal.png" alt="" class="img-fluid d-block d-md-none w-100" style="margin-top: 20px;"></a>
-            </div>
+    <!-- Banner principal maquetado (un solo HTML para desktop y mobile) -->
+    <section class="banner_grupal">
+        <div class="banner_grupal__lienzo">
+            <h1 class="banner_grupal__curso reveal reveal_on_load reveal_up_1">
+                Curso <span class="banner_grupal__solo_mob">de <em>Inglés</em></span> <strong>conversacional</strong>
+                <span class="banner_grupal__pill">Grupal</span>
+            </h1>
+
+            <img class="banner_grupal__logo reveal reveal_on_load reveal_up_2"
+                src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/logo-Berlitz.png" alt="Berlitz">
+
+            <img class="banner_grupal__persona reveal reveal_on_load reveal_left_1"
+                src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/persona-grupal-uy.png" alt="">
+
+            <h2 class="banner_grupal__slogan">
+                <span class="reveal reveal_on_load reveal_right_2">Speak.</span>
+                <span class="reveal reveal_on_load reveal_right_3">Connect.</span>
+                <span class="banner_grupal__belong reveal reveal_on_load reveal_right_4">Belong.</span>
+            </h2>
+
+            <p class="banner_grupal__frase reveal reveal_on_load reveal_right_5">
+                Hacé que el <span class="banner_grupal__ingles">inglés</span><br>
+                sea <strong>parte de vos.</strong>
+            </p>
+
+            <a class="btn_empeza_hoy reveal reveal_on_load reveal_scale_4"
+                href="javascript:click_section('seccion_formulario')">
+                <span>Empezá hoy</span>
+                <span class="btn_empeza_hoy__flecha">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.8"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </span>
+            </a>
         </div>
-    </div>
+    </section>
 
     <!-- Banner Principal -->
     <!-- <div class="banner_principal d-none"
@@ -395,12 +422,6 @@
     <div id="header_page" class="container-fluid header">
         <div class="container mt-4">
             <div class="row">
-                <div class="col-4 col-md-2 logo d-block d-sm-none">
-                    <picture>
-                        <source srcset="assets/img/berlitz-logo.png" type="image/png">
-                        <img class="img-fluid" data-src="assets/img/berlitz-logo.png" loading="lazy">
-                    </picture>
-                </div>
                 <div class="col-md-5 offset-md-3 call">
 
                     <a id="btn-menu-xs-abrir" class="btn-menu d-block d-lg-none"><i class="fa-solid fa-bars"></i>
@@ -896,7 +917,7 @@
                     <div class="left_side reveal reveal_left_1">
                         <div class="nube">
                             <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/nube-UY.png"
-                                alt="Cuando lo hablas, el inglés se vuelve parte de ti, tu talento se expande y ya no existen límites que te separen de tu objetivo.">
+                                alt="Cuando lo hablas, el inglés se vuelve parte de vos, tu talento se expande y ya no existen límites que te separen de tu objetivo.">
                         </div>
                         <div class="slogan">
                             <div class="slogan_fila">
